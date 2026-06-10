@@ -1,0 +1,26 @@
+{
+  "pr_auc": 0.4276,
+  "roc_auc": 0.8844,
+  "ks": 0.6152,
+  "brier_calibrated": 0.02436,
+  "threshold": 0.04167,
+  "precision": 0.1604,
+  "recall": 0.7507,
+  "f1": 0.2643,
+  "tp": 3051,
+  "fp": 15970,
+  "fn": 1013,
+  "tn": 98074,
+  "brier_uncalibrated": 0.03828,
+  "baseline_gbm_only_thr0.5": {
+    "threshold": 0.5,
+    "precision": 0.2539,
+    "recall": 0.6129,
+    "f1": 0.359,
+    "tp": 2491,
+    "fp": 7321,
+    "fn": 1573,
+    "tn": 106723
+  },
+  "chosen_threshold_source": "min expected cost on validation"
+}

@@ -1,0 +1,6 @@
+# Optional production swap-ins (not needed to run the core pipeline)
+lightgbm>=4.0      # drop-in for the gradient-boosting model (models/lightgbm_variant.py)
+shap>=0.44         # production explainer (models/lightgbm_variant.py)
+torch>=2.0         # LSTM sequence model (models/lstm_torch.py)
+fastapi>=0.110     # production scoring API (serve/app_fastapi.py)
+uvicorn>=0.27      # ASGI server for FastAPI

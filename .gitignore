@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+data/transactions.csv
+data/*.parquet
+artifacts/*.joblib
+artifacts/*.pt
+.ipynb_checkpoints/
+.venv/
+data/ieee/
